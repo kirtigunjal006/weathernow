@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🌤️ WeatherNow</h1>
+            <p>Check weather anywhere in the world</p>
+        </header>
+
+        <form class="search-box">
+            <label for="city">Search City</label>
+            <input type="text" id="city" placeholder="Enter city name">
+            <button type="submit">Search</button>
+        </form>
+
+        <section class="current-weather">
+            <h2>Current Weather</h2>
+            <h3>Pune, India</h3>
+            <div class="weather-icon">☀️</div>
+            <h1 class="current-temp">28°C</h1>
+            <p>Sunny</p>
+
+            <div class="details">
+                <p>💨 Wind Speed: 12 km/h</p>
+                <p>💧 Humidity: 45%</p>
+            </div>
+        </section>
+
+        <section class="forecast">
+            <h2>7 Days Forecast</h2>
+
+            <div class="forecast-container">
+                <div class="forecast-card">
+                    <h3>Mon</h3>
+                    <span>☀️</span>
+                    <p>30°C / 22°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Tue</h3>
+                    <span>🌤️</span>
+                    <p>29°C / 21°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Wed</h3>
+                    <span>☁️</span>
+                    <p>27°C / 20°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Thu</h3>
+                    <span>🌧️</span>
+                    <p>25°C / 19°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Fri</h3>
+                    <span>⛅</span>
+                    <p>28°C / 21°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Sat</h3>
+                    <span>☀️</span>
+                    <p>31°C / 23°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Sun</h3>
+                    <span>🌤️</span>
+                    <p>29°C / 22°C</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
