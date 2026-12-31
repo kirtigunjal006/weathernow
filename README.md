@@ -1,36 +1,22 @@
-WeatherNow – City Weather Dashboard
+# WeatherNow - City Weather Dashboard
 
-About the Project
+WeatherNow is a simple weather dashboard built using HTML, CSS, and JavaScript.
 
-WeatherNow is a responsive city weather dashboard developed using HTML, CSS and JavaScript. It displays weather information in a simple and user-friendly interface.
+## Features
+- Search for a city name
+- Display current weather information
+- Show 7 days weather forecast dynamically
+- Switch between Celsius and Fahrenheit
+- Display weather conditions using emojis
+- Responsive design
 
-Features
-
-- City Search Form
-- Current Weather Display
-- Temperature Information
-- Wind Speed and Humidity
-- 7 Days Weather Forecast
-- Responsive Design
-
-Technologies Used
-
-- HTML5
-- CSS3
+## Technologies Used
+- HTML
+- CSS
 - JavaScript
-- GitHub
 
-Project Type
+## Project Demo
+https://kirtigunjal006.github.io/weathernow/
 
-Frontend Web Development Project
-
-Internship Details
-
-- Organization: SkillMe
-- Domain: Web Development
-- Project: WeatherNow – City Weather Dashboard
-- Week: 1
-
-Project Status
-
-Week 1 – Static Weather Dashboard Completed.
+## GitHub Repository
+https://github.com/kirtigunjal006/weathernow
