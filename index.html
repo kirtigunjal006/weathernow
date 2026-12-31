@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WeatherNow City Dashboard</title>
+    <title>WeatherNow Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -22,64 +22,23 @@
         </form>
 
         <section class="current-weather">
-            <h2>Current Weather</h2>
-            <h3>Pune, India</h3>
-            <div class="weather-icon">☀️</div>
-            <h1 class="current-temp">28°C</h1>
-            <p>Sunny</p>
+    <h2>Current Weather</h2>
+    <h3>Weather Details</h3>
+    <div class="weather-icon">☀️</div>
+    <h1 class="current-temp">28°C</h1>
+    <p>Sunny</p>
 
-            <div class="details">
-                <p>💨 Wind Speed: 12 km/h</p>
-                <p>💧 Humidity: 45%</p>
-            </div>
-        </section>
+    <div class="details">
+        <p>Wind Speed: 12 km/h</p>
+        <p>Humidity: 45%</p>
+    </div>
 
+    <button id="unit-toggle" type="button">Switch to °F</button>
+</section>
         <section class="forecast">
             <h2>7 Days Forecast</h2>
 
-            <div class="forecast-container">
-                <div class="forecast-card">
-                    <h3>Mon</h3>
-                    <span>☀️</span>
-                    <p>30°C / 22°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Tue</h3>
-                    <span>🌤️</span>
-                    <p>29°C / 21°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Wed</h3>
-                    <span>☁️</span>
-                    <p>27°C / 20°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Thu</h3>
-                    <span>🌧️</span>
-                    <p>25°C / 19°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Fri</h3>
-                    <span>⛅</span>
-                    <p>28°C / 21°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Sat</h3>
-                    <span>☀️</span>
-                    <p>31°C / 23°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Sun</h3>
-                    <span>🌤️</span>
-                    <p>29°C / 22°C</p>
-                </div>
-            </div>
+          <div class="forecast-container"></div> 
         </section>
 
     </div>
